@@ -1,0 +1,124 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #141e30, #243b55);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  padding: 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 600px;
+  background: rgba(255,255,255,0.1);
+  padding: 25px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.input-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.input-section input,
+.input-section button {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.input-section input {
+  background: white;
+}
+
+button {
+  background: #00b894;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #019875;
+}
+
+#taskList {
+  margin-top: 20px;
+  list-style: none;
+}
+
+.task-item {
+  background: rgba(255,255,255,0.15);
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+}
+
+.task-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.task-text.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.task-date {
+  font-size: 14px;
+  margin-top: 8px;
+  color: #ddd;
+}
+
+.actions {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+.actions button {
+  flex: 1;
+}
+
+.complete-btn {
+  background: #0984e3;
+}
+
+.edit-btn {
+  background: #fdcb6e;
+  color: black;
+}
+
+.delete-btn {
+  background: #d63031;
+}
+
+.complete-btn:hover {
+  background: #0769b1;
+}
+
+.edit-btn:hover {
+  background: #e0b85d;
+}
+
+.delete-btn:hover {
+  background: #b71c1c;
+}
